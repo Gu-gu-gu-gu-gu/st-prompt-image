@@ -1,0 +1,44 @@
+<div class="stpi-content">
+    <div class="stpi-row stpi-row-wrap">
+        <label class="stpi-switch">
+            <input type="checkbox" id="stpi-enabled">
+            <span>启用注入</span>
+        </label>
+        <label class="stpi-switch" style="margin-left: 10px;">
+            <input type="checkbox" id="stpi-compress">
+            <span>保存前压缩</span>
+        </label>
+        <label class="stpi-inline-label" style="margin-left: auto;">最长边
+            <input type="text" id="stpi-max-side" class="text_pole stpi-num-input" placeholder="1024">
+        </label>
+    </div>
+
+    <div class="stpi-tip">
+        在任意提示词里写 <code>{{img:名称}}</code>，发送前会自动替换成真正的图片段。目标模型必须支持识图。
+    </div>
+
+    <div class="stpi-block">
+        <div class="stpi-block-title">添加图片</div>
+        <input type="text" id="stpi-name-input" class="text_pole" placeholder="名称，例如 avatar">
+        <div id="stpi-drop-zone" class="stpi-drop-zone">
+            <div class="stpi-drop-main"><i class="fa-solid fa-cloud-arrow-up"></i> 点击选择或拖入图片</div>
+            <div class="stpi-drop-sub">面板打开时直接粘贴也可上传</div>
+            <input type="file" id="stpi-file-input" accept="image/*">
+        </div>
+        <div id="stpi-upload-hint" class="stpi-hint" style="text-align: center;">未选择文件</div>
+        <div class="stpi-hint">开启压缩会按最长边缩放并转 JPEG，大幅减小设置体积。透明背景会变白。</div>
+        <div class="stpi-row" style="justify-content: center; gap: 15px; margin-top: 5px;">
+            <div id="stpi-save-btn" class="stpi-btn stpi-btn-primary">保存图片</div>
+            <div id="stpi-clear-btn" class="stpi-btn stpi-btn-secondary">清空选择</div>
+        </div>
+    </div>
+
+    <div class="stpi-block">
+        <div class="stpi-block-title-row">
+            <div class="stpi-block-title">图片库</div>
+            <div id="stpi-total-info" class="stpi-hint"></div>
+        </div>
+        <input type="text" id="stpi-search-input" class="text_pole" placeholder="🔍 按名称搜索">
+        <div id="stpi-image-list" class="stpi-list"></div>
+    </div>
+</div>
